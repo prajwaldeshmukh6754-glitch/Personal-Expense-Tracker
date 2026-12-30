@@ -1,0 +1,14 @@
+[
+    {
+        "date": "2027-12-30",
+        "category": "travel",
+        "description": "lunch",
+        "amount": 150.0
+    },
+    {
+        "date": "2027-05-15",
+        "category": "food",
+        "description": "lunch",
+        "amount": 250.0
+    }
+]
